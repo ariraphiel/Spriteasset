@@ -1,0 +1,50 @@
+{
+  "tile_size": 32,
+  "orientation": "side_scroller",
+  "palette": {
+    "roof": [
+      "T014",
+      "T015",
+      "T036"
+    ],
+    "upper_windows": [
+      "T009",
+      "T004",
+      "T003",
+      "T005",
+      "T031",
+      "T087",
+      "T088",
+      "T068"
+    ],
+    "upper_walls": [
+      "T085",
+      "T086",
+      "T018",
+      "T016"
+    ],
+    "separators": [
+      "T093",
+      "T102",
+      "T058",
+      "T059"
+    ],
+    "ground": [
+      "T143",
+      "T144",
+      "T147",
+      "T128",
+      "T146",
+      "T145",
+      "T124",
+      "T120"
+    ]
+  },
+  "generator_constraints": [
+    "Use 1 roof row: choose from roof tiles only.",
+    "Use 2 ground rows: prefer SHOP_WINDOW and SHOP_SIGN; optionally mix in WALL_FILL for variety.",
+    "Upper floors: repeat WINDOW_FILL with occasional WALL_FILL; cadence: window every 2-3 tiles.",
+    "Insert a separator row between floors (FLOOR_SEPARATOR preferred).",
+    "Building width between 8 and 24 tiles; floors between 2 and 6."
+  ]
+}

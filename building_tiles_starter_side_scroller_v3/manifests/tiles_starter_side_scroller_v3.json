@@ -1,0 +1,917 @@
+[
+  {
+    "id": "T014",
+    "file": "roof_roof_cap_i_01__T014__tile_014_r00_c13.png",
+    "type": "ROOF_CAP",
+    "zone": "ROOF",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "ROOF",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "SKY"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "left": [
+        "ROOF"
+      ],
+      "right": [
+        "ROOF"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: ROOF/ROOF_CAP/I"
+  },
+  {
+    "id": "T015",
+    "file": "roof_roof_cap_i_02__T015__tile_015_r00_c14.png",
+    "type": "ROOF_CAP",
+    "zone": "ROOF",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "ROOF",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "SKY"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "left": [
+        "ROOF"
+      ],
+      "right": [
+        "ROOF"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: ROOF/ROOF_CAP/I"
+  },
+  {
+    "id": "T036",
+    "file": "roof_roof_cap_i_03__T036__tile_036_r01_c13.png",
+    "type": "ROOF_CAP",
+    "zone": "ROOF",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "ROOF",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "SKY"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "left": [
+        "ROOF"
+      ],
+      "right": [
+        "ROOF"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: ROOF/ROOF_CAP/I"
+  },
+  {
+    "id": "T009",
+    "file": "upper_window_fill_i_01__T009__tile_009_r00_c08.png",
+    "type": "WINDOW_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WINDOW",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "right": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WINDOW_FILL/I"
+  },
+  {
+    "id": "T004",
+    "file": "upper_window_fill_i_02__T004__tile_004_r00_c03.png",
+    "type": "WINDOW_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WINDOW",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "right": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WINDOW_FILL/I"
+  },
+  {
+    "id": "T003",
+    "file": "upper_window_fill_i_03__T003__tile_003_r00_c02.png",
+    "type": "WINDOW_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WINDOW",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "right": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WINDOW_FILL/I"
+  },
+  {
+    "id": "T005",
+    "file": "upper_window_fill_i_04__T005__tile_005_r00_c04.png",
+    "type": "WINDOW_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WINDOW",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "right": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WINDOW_FILL/I"
+  },
+  {
+    "id": "T031",
+    "file": "upper_window_fill_i_05__T031__tile_031_r01_c08.png",
+    "type": "WINDOW_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WINDOW",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "right": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WINDOW_FILL/I"
+  },
+  {
+    "id": "T087",
+    "file": "upper_window_fill_i_06__T087__tile_087_r03_c20.png",
+    "type": "WINDOW_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WINDOW",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "right": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WINDOW_FILL/I"
+  },
+  {
+    "id": "T088",
+    "file": "upper_window_fill_i_07__T088__tile_088_r03_c21.png",
+    "type": "WINDOW_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WINDOW",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "right": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WINDOW_FILL/I"
+  },
+  {
+    "id": "T068",
+    "file": "upper_window_fill_i_08__T068__tile_068_r03_c01.png",
+    "type": "WINDOW_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WINDOW",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "right": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WINDOW_FILL/I"
+  },
+  {
+    "id": "T085",
+    "file": "upper_wall_fill_i_01__T085__tile_085_r03_c18.png",
+    "type": "WALL_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WALL",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WALL",
+        "UPPER_WINDOW",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WALL",
+        "UPPER_WINDOW",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WALL_FILL/I"
+  },
+  {
+    "id": "T086",
+    "file": "upper_wall_fill_i_02__T086__tile_086_r03_c19.png",
+    "type": "WALL_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WALL",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WALL",
+        "UPPER_WINDOW",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WALL",
+        "UPPER_WINDOW",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WALL_FILL/I"
+  },
+  {
+    "id": "T018",
+    "file": "upper_wall_fill_i_03__T018__tile_018_r00_c17.png",
+    "type": "WALL_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WALL",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WALL",
+        "UPPER_WINDOW",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WALL",
+        "UPPER_WINDOW",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WALL_FILL/I"
+  },
+  {
+    "id": "T016",
+    "file": "upper_wall_fill_i_04__T016__tile_016_r00_c15.png",
+    "type": "WALL_FILL",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "UPPER",
+      "WALL",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WALL",
+        "UPPER_WINDOW",
+        "SEPARATOR",
+        "ROOF"
+      ],
+      "down": [
+        "UPPER_WALL",
+        "UPPER_WINDOW",
+        "SEPARATOR",
+        "GROUND"
+      ],
+      "left": [
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/WALL_FILL/I"
+  },
+  {
+    "id": "T093",
+    "file": "upper_floor_separator_i_01__T093__tile_093_r04_c04.png",
+    "type": "FLOOR_SEPARATOR",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "FLOOR",
+      "UPPER",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "GROUND"
+      ],
+      "left": [
+        "SEPARATOR"
+      ],
+      "right": [
+        "SEPARATOR"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/FLOOR_SEPARATOR/I"
+  },
+  {
+    "id": "T102",
+    "file": "upper_floor_separator_i_02__T102__tile_102_r05_c04.png",
+    "type": "FLOOR_SEPARATOR",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "FLOOR",
+      "UPPER",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "GROUND"
+      ],
+      "left": [
+        "SEPARATOR"
+      ],
+      "right": [
+        "SEPARATOR"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/FLOOR_SEPARATOR/I"
+  },
+  {
+    "id": "T058",
+    "file": "upper_accent_band_i_01__T058__tile_058_r02_c13.png",
+    "type": "ACCENT_BAND",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "ACCENT",
+      "UPPER",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "GROUND"
+      ],
+      "left": [
+        "SEPARATOR"
+      ],
+      "right": [
+        "SEPARATOR"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/ACCENT_BAND/I"
+  },
+  {
+    "id": "T059",
+    "file": "upper_accent_band_i_02__T059__tile_059_r02_c14.png",
+    "type": "ACCENT_BAND",
+    "zone": "UPPER",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "ACCENT",
+      "UPPER",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL"
+      ],
+      "down": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "GROUND"
+      ],
+      "left": [
+        "SEPARATOR"
+      ],
+      "right": [
+        "SEPARATOR"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: UPPER/ACCENT_BAND/I"
+  },
+  {
+    "id": "T143",
+    "file": "ground_shop_window_i_01__T143__tile_143_r10_c03.png",
+    "type": "SHOP_WINDOW",
+    "zone": "GROUND",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "GROUND",
+      "SHOP",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "down": [
+        "SIDEWALK"
+      ],
+      "left": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: GROUND/SHOP_WINDOW/I"
+  },
+  {
+    "id": "T144",
+    "file": "ground_shop_window_i_02__T144__tile_144_r10_c04.png",
+    "type": "SHOP_WINDOW",
+    "zone": "GROUND",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "GROUND",
+      "SHOP",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "down": [
+        "SIDEWALK"
+      ],
+      "left": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: GROUND/SHOP_WINDOW/I"
+  },
+  {
+    "id": "T147",
+    "file": "ground_shop_window_i_03__T147__tile_147_r10_c07.png",
+    "type": "SHOP_WINDOW",
+    "zone": "GROUND",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "GROUND",
+      "SHOP",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "down": [
+        "SIDEWALK"
+      ],
+      "left": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: GROUND/SHOP_WINDOW/I"
+  },
+  {
+    "id": "T128",
+    "file": "ground_shop_window_i_04__T128__tile_128_r08_c04.png",
+    "type": "SHOP_WINDOW",
+    "zone": "GROUND",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "GROUND",
+      "SHOP",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "down": [
+        "SIDEWALK"
+      ],
+      "left": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: GROUND/SHOP_WINDOW/I"
+  },
+  {
+    "id": "T146",
+    "file": "ground_shop_window_i_05__T146__tile_146_r10_c06.png",
+    "type": "SHOP_WINDOW",
+    "zone": "GROUND",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "GROUND",
+      "SHOP",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "down": [
+        "SIDEWALK"
+      ],
+      "left": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: GROUND/SHOP_WINDOW/I"
+  },
+  {
+    "id": "T145",
+    "file": "ground_shop_window_i_06__T145__tile_145_r10_c05.png",
+    "type": "SHOP_WINDOW",
+    "zone": "GROUND",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "GROUND",
+      "SHOP",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "down": [
+        "SIDEWALK"
+      ],
+      "left": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: GROUND/SHOP_WINDOW/I"
+  },
+  {
+    "id": "T124",
+    "file": "ground_shop_sign_i_01__T124__tile_124_r07_c08.png",
+    "type": "SHOP_SIGN",
+    "zone": "GROUND",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "GROUND",
+      "SHOP",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "down": [
+        "SIDEWALK"
+      ],
+      "left": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: GROUND/SHOP_SIGN/I"
+  },
+  {
+    "id": "T120",
+    "file": "ground_shop_sign_i_02__T120__tile_120_r07_c04.png",
+    "type": "SHOP_SIGN",
+    "zone": "GROUND",
+    "edge": "I",
+    "layer": "FACADE",
+    "tags": [
+      "GROUND",
+      "SHOP",
+      "starter"
+    ],
+    "connect": {
+      "up": [
+        "UPPER_WINDOW",
+        "UPPER_WALL",
+        "SEPARATOR"
+      ],
+      "down": [
+        "SIDEWALK"
+      ],
+      "left": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ],
+      "right": [
+        "GROUND",
+        "UPPER_WALL",
+        "UPPER_WINDOW"
+      ]
+    },
+    "notes": "Starter tile for modular side-scroller buildings: GROUND/SHOP_SIGN/I"
+  }
+]
