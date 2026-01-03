@@ -1,0 +1,32 @@
+id,original_filename,file,row,col,type,layer,tags,bbox,confidence
+PROP_01,tile_001_r00_c00.png,prop_01__tile_001_r00_c00.png,0,0,PROP,PROPS,['small'],"[10, 17, 21, 31]",0.55
+PROP_02,tile_002_r00_c01.png,prop_02__tile_002_r00_c01.png,0,1,PROP,PROPS,['small'],"[7, 17, 25, 31]",0.55
+PROP_03,tile_003_r00_c02.png,prop_03__tile_003_r00_c02.png,0,2,PROP,PROPS,['dense'],"[0, 10, 31, 31]",0.55
+PROP_TRASH_BIN_01,tile_004_r00_c03.png,prop_trash_bin_01__tile_004_r00_c03.png,0,3,PROP_TRASH_BIN,PROPS,"['bin', 'small', 'trash']","[8, 11, 24, 31]",0.7
+PROP_04,tile_005_r00_c04.png,prop_04__tile_005_r00_c04.png,0,4,PROP,PROPS,['dense'],"[1, 2, 29, 31]",0.55
+PROP_05,tile_006_r00_c05.png,prop_05__tile_006_r00_c05.png,0,5,PROP,PROPS,['dense'],"[6, 0, 26, 31]",0.55
+PROP_06,tile_007_r00_c06.png,prop_06__tile_007_r00_c06.png,0,6,PROP,PROPS,['dense'],"[6, 0, 26, 31]",0.55
+PROP_07,tile_008_r00_c07.png,prop_07__tile_008_r00_c07.png,0,7,PROP,PROPS,['dense'],"[6, 0, 26, 31]",0.55
+PROP_SIGN_01,tile_009_r01_c00.png,prop_sign_01__tile_009_r01_c00.png,1,0,PROP_SIGN,PROPS,"['red', 'sign', 'small']","[16, 0, 31, 15]",0.75
+PROP_SIGN_02,tile_010_r01_c01.png,prop_sign_02__tile_010_r01_c01.png,1,1,PROP_SIGN,PROPS,"['red', 'sign', 'small']","[16, 0, 31, 15]",0.75
+PROP_SIGN_03,tile_011_r01_c02.png,prop_sign_03__tile_011_r01_c02.png,1,2,PROP_SIGN,PROPS,"['red', 'sign', 'small']","[16, 0, 31, 15]",0.75
+PROP_SIGN_04,tile_012_r01_c03.png,prop_sign_04__tile_012_r01_c03.png,1,3,PROP_SIGN,PROPS,"['red', 'sign', 'small']","[16, 0, 31, 15]",0.75
+PROP_STREET_LAMP_01,tile_013_r01_c05.png,prop_street_lamp_01__tile_013_r01_c05.png,1,5,PROP_STREET_LAMP,PROPS,"['lamp', 'pole', 'tall']","[21, 0, 26, 31]",0.72
+PROP_TRASH_BIN_02,tile_014_r01_c06.png,prop_trash_bin_02__tile_014_r01_c06.png,1,6,PROP_TRASH_BIN,PROPS,"['bin', 'small', 'trash']","[1, 7, 26, 31]",0.7
+PROP_08,tile_015_r01_c07.png,prop_08__tile_015_r01_c07.png,1,7,PROP,PROPS,['dense'],"[6, 0, 26, 31]",0.55
+PROP_STREET_LAMP_02,tile_016_r01_c08.png,prop_street_lamp_02__tile_016_r01_c08.png,1,8,PROP_STREET_LAMP,PROPS,"['lamp', 'pole', 'sparse', 'tall']","[22, 0, 24, 31]",0.72
+PROP_SIGN_05,tile_017_r02_c00.png,prop_sign_05__tile_017_r02_c00.png,2,0,PROP_SIGN,PROPS,"['red', 'sign', 'small']","[16, 1, 31, 15]",0.75
+PROP_SIGN_06,tile_018_r02_c01.png,prop_sign_06__tile_018_r02_c01.png,2,1,PROP_SIGN,PROPS,"['red', 'sign', 'small']","[16, 1, 31, 15]",0.75
+PROP_SIGN_07,tile_019_r02_c02.png,prop_sign_07__tile_019_r02_c02.png,2,2,PROP_SIGN,PROPS,"['red', 'sign', 'small']","[16, 0, 31, 14]",0.75
+PROP_SIGN_08,tile_020_r02_c03.png,prop_sign_08__tile_020_r02_c03.png,2,3,PROP_SIGN,PROPS,"['red', 'sign', 'small']","[16, 1, 31, 15]",0.75
+PROP_STREET_LAMP_03,tile_021_r02_c05.png,prop_street_lamp_03__tile_021_r02_c05.png,2,5,PROP_STREET_LAMP,PROPS,"['lamp', 'pole', 'tall']","[21, 0, 26, 31]",0.72
+PROP_STREET_LAMP_04,tile_022_r02_c06.png,prop_street_lamp_04__tile_022_r02_c06.png,2,6,PROP_STREET_LAMP,PROPS,"['lamp', 'pole', 'tall']","[21, 0, 26, 31]",0.72
+PROP_STREET_LAMP_05,tile_023_r02_c07.png,prop_street_lamp_05__tile_023_r02_c07.png,2,7,PROP_STREET_LAMP,PROPS,"['lamp', 'pole', 'tall']","[21, 0, 26, 31]",0.72
+PROP_STREET_LAMP_06,tile_024_r02_c08.png,prop_street_lamp_06__tile_024_r02_c08.png,2,8,PROP_STREET_LAMP,PROPS,"['lamp', 'pole', 'sparse', 'tall']","[22, 0, 24, 31]",0.72
+PROP_ROAD_MARKING_01,tile_025_r03_c00.png,prop_road_marking_01__tile_025_r03_c00.png,3,0,PROP_ROAD_MARKING,PROPS,"['arrow', 'marking', 'small']","[16, 0, 31, 15]",0.68
+PROP_ROAD_MARKING_02,tile_026_r03_c01.png,prop_road_marking_02__tile_026_r03_c01.png,3,1,PROP_ROAD_MARKING,PROPS,"['arrow', 'marking', 'small']","[16, 0, 31, 15]",0.68
+PROP_ROAD_MARKING_03,tile_027_r03_c02.png,prop_road_marking_03__tile_027_r03_c02.png,3,2,PROP_ROAD_MARKING,PROPS,"['arrow', 'marking', 'small']","[17, 1, 30, 14]",0.68
+PROP_STREET_LAMP_07,tile_028_r03_c05.png,prop_street_lamp_07__tile_028_r03_c05.png,3,5,PROP_STREET_LAMP,PROPS,"['lamp', 'pole', 'tall']","[20, 0, 27, 31]",0.72
+PROP_STREET_LAMP_08,tile_029_r03_c06.png,prop_street_lamp_08__tile_029_r03_c06.png,3,6,PROP_STREET_LAMP,PROPS,"['lamp', 'pole', 'tall']","[20, 0, 27, 31]",0.72
+PROP_STREET_LAMP_09,tile_030_r03_c07.png,prop_street_lamp_09__tile_030_r03_c07.png,3,7,PROP_STREET_LAMP,PROPS,"['lamp', 'pole', 'tall']","[20, 0, 27, 31]",0.72
+PROP_STREET_LAMP_10,tile_031_r03_c08.png,prop_street_lamp_10__tile_031_r03_c08.png,3,8,PROP_STREET_LAMP,PROPS,"['lamp', 'pole', 'sparse', 'tall']","[21, 0, 25, 31]",0.72

@@ -1,0 +1,640 @@
+[
+  {
+    "id": "PROP_01",
+    "original_filename": "tile_001_r00_c00.png",
+    "file": "prop_01__tile_001_r00_c00.png",
+    "row": 0,
+    "col": 0,
+    "type": "PROP",
+    "layer": "PROPS",
+    "tags": [
+      "small"
+    ],
+    "bbox": [
+      10,
+      17,
+      21,
+      31
+    ],
+    "confidence": 0.55
+  },
+  {
+    "id": "PROP_02",
+    "original_filename": "tile_002_r00_c01.png",
+    "file": "prop_02__tile_002_r00_c01.png",
+    "row": 0,
+    "col": 1,
+    "type": "PROP",
+    "layer": "PROPS",
+    "tags": [
+      "small"
+    ],
+    "bbox": [
+      7,
+      17,
+      25,
+      31
+    ],
+    "confidence": 0.55
+  },
+  {
+    "id": "PROP_03",
+    "original_filename": "tile_003_r00_c02.png",
+    "file": "prop_03__tile_003_r00_c02.png",
+    "row": 0,
+    "col": 2,
+    "type": "PROP",
+    "layer": "PROPS",
+    "tags": [
+      "dense"
+    ],
+    "bbox": [
+      0,
+      10,
+      31,
+      31
+    ],
+    "confidence": 0.55
+  },
+  {
+    "id": "PROP_TRASH_BIN_01",
+    "original_filename": "tile_004_r00_c03.png",
+    "file": "prop_trash_bin_01__tile_004_r00_c03.png",
+    "row": 0,
+    "col": 3,
+    "type": "PROP_TRASH_BIN",
+    "layer": "PROPS",
+    "tags": [
+      "bin",
+      "small",
+      "trash"
+    ],
+    "bbox": [
+      8,
+      11,
+      24,
+      31
+    ],
+    "confidence": 0.7
+  },
+  {
+    "id": "PROP_04",
+    "original_filename": "tile_005_r00_c04.png",
+    "file": "prop_04__tile_005_r00_c04.png",
+    "row": 0,
+    "col": 4,
+    "type": "PROP",
+    "layer": "PROPS",
+    "tags": [
+      "dense"
+    ],
+    "bbox": [
+      1,
+      2,
+      29,
+      31
+    ],
+    "confidence": 0.55
+  },
+  {
+    "id": "PROP_05",
+    "original_filename": "tile_006_r00_c05.png",
+    "file": "prop_05__tile_006_r00_c05.png",
+    "row": 0,
+    "col": 5,
+    "type": "PROP",
+    "layer": "PROPS",
+    "tags": [
+      "dense"
+    ],
+    "bbox": [
+      6,
+      0,
+      26,
+      31
+    ],
+    "confidence": 0.55
+  },
+  {
+    "id": "PROP_06",
+    "original_filename": "tile_007_r00_c06.png",
+    "file": "prop_06__tile_007_r00_c06.png",
+    "row": 0,
+    "col": 6,
+    "type": "PROP",
+    "layer": "PROPS",
+    "tags": [
+      "dense"
+    ],
+    "bbox": [
+      6,
+      0,
+      26,
+      31
+    ],
+    "confidence": 0.55
+  },
+  {
+    "id": "PROP_07",
+    "original_filename": "tile_008_r00_c07.png",
+    "file": "prop_07__tile_008_r00_c07.png",
+    "row": 0,
+    "col": 7,
+    "type": "PROP",
+    "layer": "PROPS",
+    "tags": [
+      "dense"
+    ],
+    "bbox": [
+      6,
+      0,
+      26,
+      31
+    ],
+    "confidence": 0.55
+  },
+  {
+    "id": "PROP_SIGN_01",
+    "original_filename": "tile_009_r01_c00.png",
+    "file": "prop_sign_01__tile_009_r01_c00.png",
+    "row": 1,
+    "col": 0,
+    "type": "PROP_SIGN",
+    "layer": "PROPS",
+    "tags": [
+      "red",
+      "sign",
+      "small"
+    ],
+    "bbox": [
+      16,
+      0,
+      31,
+      15
+    ],
+    "confidence": 0.75
+  },
+  {
+    "id": "PROP_SIGN_02",
+    "original_filename": "tile_010_r01_c01.png",
+    "file": "prop_sign_02__tile_010_r01_c01.png",
+    "row": 1,
+    "col": 1,
+    "type": "PROP_SIGN",
+    "layer": "PROPS",
+    "tags": [
+      "red",
+      "sign",
+      "small"
+    ],
+    "bbox": [
+      16,
+      0,
+      31,
+      15
+    ],
+    "confidence": 0.75
+  },
+  {
+    "id": "PROP_SIGN_03",
+    "original_filename": "tile_011_r01_c02.png",
+    "file": "prop_sign_03__tile_011_r01_c02.png",
+    "row": 1,
+    "col": 2,
+    "type": "PROP_SIGN",
+    "layer": "PROPS",
+    "tags": [
+      "red",
+      "sign",
+      "small"
+    ],
+    "bbox": [
+      16,
+      0,
+      31,
+      15
+    ],
+    "confidence": 0.75
+  },
+  {
+    "id": "PROP_SIGN_04",
+    "original_filename": "tile_012_r01_c03.png",
+    "file": "prop_sign_04__tile_012_r01_c03.png",
+    "row": 1,
+    "col": 3,
+    "type": "PROP_SIGN",
+    "layer": "PROPS",
+    "tags": [
+      "red",
+      "sign",
+      "small"
+    ],
+    "bbox": [
+      16,
+      0,
+      31,
+      15
+    ],
+    "confidence": 0.75
+  },
+  {
+    "id": "PROP_STREET_LAMP_01",
+    "original_filename": "tile_013_r01_c05.png",
+    "file": "prop_street_lamp_01__tile_013_r01_c05.png",
+    "row": 1,
+    "col": 5,
+    "type": "PROP_STREET_LAMP",
+    "layer": "PROPS",
+    "tags": [
+      "lamp",
+      "pole",
+      "tall"
+    ],
+    "bbox": [
+      21,
+      0,
+      26,
+      31
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "PROP_TRASH_BIN_02",
+    "original_filename": "tile_014_r01_c06.png",
+    "file": "prop_trash_bin_02__tile_014_r01_c06.png",
+    "row": 1,
+    "col": 6,
+    "type": "PROP_TRASH_BIN",
+    "layer": "PROPS",
+    "tags": [
+      "bin",
+      "small",
+      "trash"
+    ],
+    "bbox": [
+      1,
+      7,
+      26,
+      31
+    ],
+    "confidence": 0.7
+  },
+  {
+    "id": "PROP_08",
+    "original_filename": "tile_015_r01_c07.png",
+    "file": "prop_08__tile_015_r01_c07.png",
+    "row": 1,
+    "col": 7,
+    "type": "PROP",
+    "layer": "PROPS",
+    "tags": [
+      "dense"
+    ],
+    "bbox": [
+      6,
+      0,
+      26,
+      31
+    ],
+    "confidence": 0.55
+  },
+  {
+    "id": "PROP_STREET_LAMP_02",
+    "original_filename": "tile_016_r01_c08.png",
+    "file": "prop_street_lamp_02__tile_016_r01_c08.png",
+    "row": 1,
+    "col": 8,
+    "type": "PROP_STREET_LAMP",
+    "layer": "PROPS",
+    "tags": [
+      "lamp",
+      "pole",
+      "sparse",
+      "tall"
+    ],
+    "bbox": [
+      22,
+      0,
+      24,
+      31
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "PROP_SIGN_05",
+    "original_filename": "tile_017_r02_c00.png",
+    "file": "prop_sign_05__tile_017_r02_c00.png",
+    "row": 2,
+    "col": 0,
+    "type": "PROP_SIGN",
+    "layer": "PROPS",
+    "tags": [
+      "red",
+      "sign",
+      "small"
+    ],
+    "bbox": [
+      16,
+      1,
+      31,
+      15
+    ],
+    "confidence": 0.75
+  },
+  {
+    "id": "PROP_SIGN_06",
+    "original_filename": "tile_018_r02_c01.png",
+    "file": "prop_sign_06__tile_018_r02_c01.png",
+    "row": 2,
+    "col": 1,
+    "type": "PROP_SIGN",
+    "layer": "PROPS",
+    "tags": [
+      "red",
+      "sign",
+      "small"
+    ],
+    "bbox": [
+      16,
+      1,
+      31,
+      15
+    ],
+    "confidence": 0.75
+  },
+  {
+    "id": "PROP_SIGN_07",
+    "original_filename": "tile_019_r02_c02.png",
+    "file": "prop_sign_07__tile_019_r02_c02.png",
+    "row": 2,
+    "col": 2,
+    "type": "PROP_SIGN",
+    "layer": "PROPS",
+    "tags": [
+      "red",
+      "sign",
+      "small"
+    ],
+    "bbox": [
+      16,
+      0,
+      31,
+      14
+    ],
+    "confidence": 0.75
+  },
+  {
+    "id": "PROP_SIGN_08",
+    "original_filename": "tile_020_r02_c03.png",
+    "file": "prop_sign_08__tile_020_r02_c03.png",
+    "row": 2,
+    "col": 3,
+    "type": "PROP_SIGN",
+    "layer": "PROPS",
+    "tags": [
+      "red",
+      "sign",
+      "small"
+    ],
+    "bbox": [
+      16,
+      1,
+      31,
+      15
+    ],
+    "confidence": 0.75
+  },
+  {
+    "id": "PROP_STREET_LAMP_03",
+    "original_filename": "tile_021_r02_c05.png",
+    "file": "prop_street_lamp_03__tile_021_r02_c05.png",
+    "row": 2,
+    "col": 5,
+    "type": "PROP_STREET_LAMP",
+    "layer": "PROPS",
+    "tags": [
+      "lamp",
+      "pole",
+      "tall"
+    ],
+    "bbox": [
+      21,
+      0,
+      26,
+      31
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "PROP_STREET_LAMP_04",
+    "original_filename": "tile_022_r02_c06.png",
+    "file": "prop_street_lamp_04__tile_022_r02_c06.png",
+    "row": 2,
+    "col": 6,
+    "type": "PROP_STREET_LAMP",
+    "layer": "PROPS",
+    "tags": [
+      "lamp",
+      "pole",
+      "tall"
+    ],
+    "bbox": [
+      21,
+      0,
+      26,
+      31
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "PROP_STREET_LAMP_05",
+    "original_filename": "tile_023_r02_c07.png",
+    "file": "prop_street_lamp_05__tile_023_r02_c07.png",
+    "row": 2,
+    "col": 7,
+    "type": "PROP_STREET_LAMP",
+    "layer": "PROPS",
+    "tags": [
+      "lamp",
+      "pole",
+      "tall"
+    ],
+    "bbox": [
+      21,
+      0,
+      26,
+      31
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "PROP_STREET_LAMP_06",
+    "original_filename": "tile_024_r02_c08.png",
+    "file": "prop_street_lamp_06__tile_024_r02_c08.png",
+    "row": 2,
+    "col": 8,
+    "type": "PROP_STREET_LAMP",
+    "layer": "PROPS",
+    "tags": [
+      "lamp",
+      "pole",
+      "sparse",
+      "tall"
+    ],
+    "bbox": [
+      22,
+      0,
+      24,
+      31
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "PROP_ROAD_MARKING_01",
+    "original_filename": "tile_025_r03_c00.png",
+    "file": "prop_road_marking_01__tile_025_r03_c00.png",
+    "row": 3,
+    "col": 0,
+    "type": "PROP_ROAD_MARKING",
+    "layer": "PROPS",
+    "tags": [
+      "arrow",
+      "marking",
+      "small"
+    ],
+    "bbox": [
+      16,
+      0,
+      31,
+      15
+    ],
+    "confidence": 0.68
+  },
+  {
+    "id": "PROP_ROAD_MARKING_02",
+    "original_filename": "tile_026_r03_c01.png",
+    "file": "prop_road_marking_02__tile_026_r03_c01.png",
+    "row": 3,
+    "col": 1,
+    "type": "PROP_ROAD_MARKING",
+    "layer": "PROPS",
+    "tags": [
+      "arrow",
+      "marking",
+      "small"
+    ],
+    "bbox": [
+      16,
+      0,
+      31,
+      15
+    ],
+    "confidence": 0.68
+  },
+  {
+    "id": "PROP_ROAD_MARKING_03",
+    "original_filename": "tile_027_r03_c02.png",
+    "file": "prop_road_marking_03__tile_027_r03_c02.png",
+    "row": 3,
+    "col": 2,
+    "type": "PROP_ROAD_MARKING",
+    "layer": "PROPS",
+    "tags": [
+      "arrow",
+      "marking",
+      "small"
+    ],
+    "bbox": [
+      17,
+      1,
+      30,
+      14
+    ],
+    "confidence": 0.68
+  },
+  {
+    "id": "PROP_STREET_LAMP_07",
+    "original_filename": "tile_028_r03_c05.png",
+    "file": "prop_street_lamp_07__tile_028_r03_c05.png",
+    "row": 3,
+    "col": 5,
+    "type": "PROP_STREET_LAMP",
+    "layer": "PROPS",
+    "tags": [
+      "lamp",
+      "pole",
+      "tall"
+    ],
+    "bbox": [
+      20,
+      0,
+      27,
+      31
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "PROP_STREET_LAMP_08",
+    "original_filename": "tile_029_r03_c06.png",
+    "file": "prop_street_lamp_08__tile_029_r03_c06.png",
+    "row": 3,
+    "col": 6,
+    "type": "PROP_STREET_LAMP",
+    "layer": "PROPS",
+    "tags": [
+      "lamp",
+      "pole",
+      "tall"
+    ],
+    "bbox": [
+      20,
+      0,
+      27,
+      31
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "PROP_STREET_LAMP_09",
+    "original_filename": "tile_030_r03_c07.png",
+    "file": "prop_street_lamp_09__tile_030_r03_c07.png",
+    "row": 3,
+    "col": 7,
+    "type": "PROP_STREET_LAMP",
+    "layer": "PROPS",
+    "tags": [
+      "lamp",
+      "pole",
+      "tall"
+    ],
+    "bbox": [
+      20,
+      0,
+      27,
+      31
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "PROP_STREET_LAMP_10",
+    "original_filename": "tile_031_r03_c08.png",
+    "file": "prop_street_lamp_10__tile_031_r03_c08.png",
+    "row": 3,
+    "col": 8,
+    "type": "PROP_STREET_LAMP",
+    "layer": "PROPS",
+    "tags": [
+      "lamp",
+      "pole",
+      "sparse",
+      "tall"
+    ],
+    "bbox": [
+      21,
+      0,
+      25,
+      31
+    ],
+    "confidence": 0.72
+  }
+]
