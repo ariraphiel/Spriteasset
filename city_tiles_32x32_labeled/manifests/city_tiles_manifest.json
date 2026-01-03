@@ -1,0 +1,1133 @@
+[
+  {
+    "id": "FLOOR_FILL_01",
+    "original_filename": "tile_001_r00_c00.png",
+    "file": "floor_fill_01__tile_001_r00_c00.png",
+    "row": 0,
+    "col": 0,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_02",
+    "original_filename": "tile_002_r00_c01.png",
+    "file": "floor_fill_02__tile_002_r00_c01.png",
+    "row": 0,
+    "col": 1,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_03",
+    "original_filename": "tile_003_r00_c02.png",
+    "file": "floor_fill_03__tile_003_r00_c02.png",
+    "row": 0,
+    "col": 2,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_04",
+    "original_filename": "tile_004_r00_c03.png",
+    "file": "floor_fill_04__tile_004_r00_c03.png",
+    "row": 0,
+    "col": 3,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_05",
+    "original_filename": "tile_005_r00_c04.png",
+    "file": "floor_fill_05__tile_005_r00_c04.png",
+    "row": 0,
+    "col": 4,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_06",
+    "original_filename": "tile_006_r00_c05.png",
+    "file": "floor_fill_06__tile_006_r00_c05.png",
+    "row": 0,
+    "col": 5,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_07",
+    "original_filename": "tile_007_r00_c06.png",
+    "file": "floor_fill_07__tile_007_r00_c06.png",
+    "row": 0,
+    "col": 6,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_08",
+    "original_filename": "tile_008_r00_c07.png",
+    "file": "floor_fill_08__tile_008_r00_c07.png",
+    "row": 0,
+    "col": 7,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_09",
+    "original_filename": "tile_009_r00_c08.png",
+    "file": "floor_fill_09__tile_009_r00_c08.png",
+    "row": 0,
+    "col": 8,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_10",
+    "original_filename": "tile_010_r00_c10.png",
+    "file": "floor_fill_10__tile_010_r00_c10.png",
+    "row": 0,
+    "col": 10,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_11",
+    "original_filename": "tile_011_r00_c12.png",
+    "file": "floor_fill_11__tile_011_r00_c12.png",
+    "row": 0,
+    "col": 12,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_12",
+    "original_filename": "tile_012_r01_c00.png",
+    "file": "floor_fill_12__tile_012_r01_c00.png",
+    "row": 1,
+    "col": 0,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_13",
+    "original_filename": "tile_013_r01_c02.png",
+    "file": "floor_fill_13__tile_013_r01_c02.png",
+    "row": 1,
+    "col": 2,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_14",
+    "original_filename": "tile_014_r01_c03.png",
+    "file": "floor_fill_14__tile_014_r01_c03.png",
+    "row": 1,
+    "col": 3,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_15",
+    "original_filename": "tile_015_r01_c05.png",
+    "file": "floor_fill_15__tile_015_r01_c05.png",
+    "row": 1,
+    "col": 5,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_16",
+    "original_filename": "tile_016_r01_c06.png",
+    "file": "floor_fill_16__tile_016_r01_c06.png",
+    "row": 1,
+    "col": 6,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_17",
+    "original_filename": "tile_017_r01_c08.png",
+    "file": "floor_fill_17__tile_017_r01_c08.png",
+    "row": 1,
+    "col": 8,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_18",
+    "original_filename": "tile_018_r01_c09.png",
+    "file": "floor_fill_18__tile_018_r01_c09.png",
+    "row": 1,
+    "col": 9,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_19",
+    "original_filename": "tile_019_r01_c10.png",
+    "file": "floor_fill_19__tile_019_r01_c10.png",
+    "row": 1,
+    "col": 10,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_20",
+    "original_filename": "tile_020_r01_c11.png",
+    "file": "floor_fill_20__tile_020_r01_c11.png",
+    "row": 1,
+    "col": 11,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_21",
+    "original_filename": "tile_021_r01_c12.png",
+    "file": "floor_fill_21__tile_021_r01_c12.png",
+    "row": 1,
+    "col": 12,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_22",
+    "original_filename": "tile_022_r02_c00.png",
+    "file": "floor_fill_22__tile_022_r02_c00.png",
+    "row": 2,
+    "col": 0,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_23",
+    "original_filename": "tile_023_r02_c01.png",
+    "file": "floor_fill_23__tile_023_r02_c01.png",
+    "row": 2,
+    "col": 1,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_24",
+    "original_filename": "tile_024_r02_c02.png",
+    "file": "floor_fill_24__tile_024_r02_c02.png",
+    "row": 2,
+    "col": 2,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_25",
+    "original_filename": "tile_025_r02_c03.png",
+    "file": "floor_fill_25__tile_025_r02_c03.png",
+    "row": 2,
+    "col": 3,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_26",
+    "original_filename": "tile_026_r02_c04.png",
+    "file": "floor_fill_26__tile_026_r02_c04.png",
+    "row": 2,
+    "col": 4,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_27",
+    "original_filename": "tile_027_r02_c05.png",
+    "file": "floor_fill_27__tile_027_r02_c05.png",
+    "row": 2,
+    "col": 5,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_28",
+    "original_filename": "tile_028_r02_c06.png",
+    "file": "floor_fill_28__tile_028_r02_c06.png",
+    "row": 2,
+    "col": 6,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_29",
+    "original_filename": "tile_029_r02_c07.png",
+    "file": "floor_fill_29__tile_029_r02_c07.png",
+    "row": 2,
+    "col": 7,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_30",
+    "original_filename": "tile_030_r02_c08.png",
+    "file": "floor_fill_30__tile_030_r02_c08.png",
+    "row": 2,
+    "col": 8,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_31",
+    "original_filename": "tile_031_r02_c10.png",
+    "file": "floor_fill_31__tile_031_r02_c10.png",
+    "row": 2,
+    "col": 10,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_32",
+    "original_filename": "tile_032_r02_c12.png",
+    "file": "floor_fill_32__tile_032_r02_c12.png",
+    "row": 2,
+    "col": 12,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_33",
+    "original_filename": "tile_033_r03_c00.png",
+    "file": "floor_fill_33__tile_033_r03_c00.png",
+    "row": 3,
+    "col": 0,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_34",
+    "original_filename": "tile_034_r03_c01.png",
+    "file": "floor_fill_34__tile_034_r03_c01.png",
+    "row": 3,
+    "col": 1,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_35",
+    "original_filename": "tile_035_r03_c02.png",
+    "file": "floor_fill_35__tile_035_r03_c02.png",
+    "row": 3,
+    "col": 2,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_36",
+    "original_filename": "tile_036_r03_c03.png",
+    "file": "floor_fill_36__tile_036_r03_c03.png",
+    "row": 3,
+    "col": 3,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_37",
+    "original_filename": "tile_037_r03_c04.png",
+    "file": "floor_fill_37__tile_037_r03_c04.png",
+    "row": 3,
+    "col": 4,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_38",
+    "original_filename": "tile_038_r03_c05.png",
+    "file": "floor_fill_38__tile_038_r03_c05.png",
+    "row": 3,
+    "col": 5,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "street",
+      "textured"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  },
+  {
+    "id": "FLOOR_FILL_39",
+    "original_filename": "tile_039_r03_c06.png",
+    "file": "floor_fill_39__tile_039_r03_c06.png",
+    "row": 3,
+    "col": 6,
+    "type": "FLOOR_FILL",
+    "layer": "GROUND",
+    "tags": [
+      "floor",
+      "ground",
+      "stone_or_concrete",
+      "street"
+    ],
+    "bbox": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "confidence": 0.7,
+    "connect": {
+      "U": true,
+      "D": true,
+      "L": true,
+      "R": true
+    },
+    "connect_code": "UDLR"
+  }
+]
